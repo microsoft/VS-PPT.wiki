@@ -4,7 +4,7 @@ Productivity Power Tools for Visual Studio, first released in 2010 is an extensi
 
 Note that this repo currently contains a subset of all extensions in [Productivity Power Tools for Visual Studio 2015](https://visualstudiogallery.msdn.microsoft.com/34ebc6a2-2777-421d-8914-e29c1dfa7f5d). Some extensions are not yet ready to be open sourced due to internal API usage and other reasons. This is work in progress.
 
-Here is the list of Productivity Power Tools extensions currently in this repo:
+Here is the list of open source Productivity Power Tools extensions currently in this repo:
 * Align Assignments
 * Copy As HTML
 * Fix Mixed Tabs
