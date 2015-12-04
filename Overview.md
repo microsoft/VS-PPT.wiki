@@ -8,7 +8,7 @@ Here is the list of Productivity Power Tools extensions currently in this repo:
 * Align Assignments
 * Copy As HTML
 * Fix Mixed Tabs
-* Click Go to Definition
+* Ctrl+Click Go to Definition
 * Match Margin
 * Middle Click Scroll
 * Peek F1
