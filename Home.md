@@ -1,7 +1,5 @@
-Welcome to the VS-PPT wiki!
-
 # Getting Started
-* Overview
-* Roadmap
+* [Overview](https://github.com/Microsoft/VS-PPT/wiki/Overview)
+* [Roadmap](https://github.com/Microsoft/VS-PPT/wiki/Roadmap)
 * [Building, testing and debugging the sources](https://github.com/Microsoft/VS-PPT/wiki/Building,-testing-and-debugging-the-sources)
-* Contributing
+* [Contributing Code](https://github.com/Microsoft/VS-PPT/wiki/Contributing-Code)
