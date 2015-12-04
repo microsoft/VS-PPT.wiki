@@ -12,7 +12,15 @@ All submissions need to meet high quality and design expectations. Submissions a
 * Simplify development process - enable working on extensions when official PPT build is installed
 
 # Open Sourcing more Productivity Power Tools Extensions
-Some PPT extensions are not yet ready to be open sourced due to internal API usage and other reasons. Visual Studio team will do the work to prepare and open source as many of them as possible (ideally all).
+Some PPT extensions are not yet ready to be open sourced due to internal API usage and other reasons. Visual Studio team will do the work to prepare and open source as many of them as possible (ideally all). Here are the extensions included into official Productivity Power Tools release, but not open sourced:
+* Custom Document Well
+* Column Guides
+* Power Commands
+* Quick Tasks
+* Solution Explorer Errors
+* Double click to maximize windows
+* Recently Closed Documents
+* Tools Options Support
 
 # Active Feature Development
 * Adding features to existing extensions
