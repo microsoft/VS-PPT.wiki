@@ -21,4 +21,4 @@ Unit tests can be run directly from Visual Studio. Just "Test/Run/All Tests".
 As usual, when you build the solution the extensions are being deployed into the Experimental instance of Visual Studio. So to try out or debug your changes just hit F5.
 
 # Contributing
-Please see [Contributing Code](https://github.com/microsoft/VS-PPT/wiki/Contributing-Code) for details on contributing changes back to the code.
+Please see [Contributing Code](https://github.com/Microsoft/VS-PPT/blob/master/CONTRIBUTING.md) for details on contributing changes back to the code.
