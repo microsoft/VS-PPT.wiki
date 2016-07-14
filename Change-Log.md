@@ -4,4 +4,4 @@
  - Fixed possible null reference exceptions
  - Fixed method documentation
 - CopyAsHTML improvements (Thanks to [@mgradwohl](https://github.com/mgradwohl) and [@Ky7m](https://github.com/Ky7m))
-- Fix crash on editing Persian text.
+- Fixed crash on editing Persian text.
